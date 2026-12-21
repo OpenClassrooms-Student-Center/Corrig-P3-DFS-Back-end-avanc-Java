@@ -11,7 +11,7 @@ La solution conserve le périmètre guidé du projet : consultation des équipem
 - DTO et validation Jakarta.
 - Gestion d'erreurs et codes HTTP.
 - Tests unitaires JUnit 5 / Mockito.
-- Consommation d'une API REST depuis React.
+- Consommation d'une API REST depuis l'interface web en JavaScript.
 
 ## Parcours de lecture
 

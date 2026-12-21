@@ -16,6 +16,6 @@ Le DTO décrit le contrat de la requête sans exposer la structure de persistanc
 
 Après démarrage du backend, ouvrir `/swagger-ui.html`.
 
-## Pourquoi le proxy Vite ?
+## Où voir l'interface ?
 
-Il permet au client de demander `/api` pendant le développement sans coder une URL de backend dans chaque appel.
+Après démarrage du backend, ouvrir `http://localhost:8080` : Spring Boot sert l'interface et l'API, sans client séparé.

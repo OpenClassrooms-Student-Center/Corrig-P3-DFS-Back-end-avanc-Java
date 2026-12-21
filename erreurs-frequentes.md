@@ -7,6 +7,6 @@
 5. Oublier `@Valid` sur le DTO.
 6. Envoyer un mauvais verbe HTTP depuis le frontend.
 7. Oublier l'en-tête `Content-Type` pour le body JSON.
-8. Laisser le frontend appeler une URL différente de celle du proxy.
+8. Laisser le frontend appeler une URL différente de celle de l'API.
 9. Ne tester que le cas nominal.
 10. Exposer le message interne d'une exception au client.

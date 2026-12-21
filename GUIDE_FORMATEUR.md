@@ -2,7 +2,7 @@
 
 ## Avant la séance
 
-Vérifier que l'apprenant sait lancer `mvn test`, démarrer Spring Boot et ouvrir le client frontend.
+Vérifier que l'apprenant sait lancer `mvn test`, démarrer Spring Boot et ouvrir l'interface sur `http://localhost:8080`.
 
 ## Déroulé conseillé
 
