@@ -14,11 +14,11 @@ Structurer le backend en couches et exposer un contrat REST consommable par un c
 
 ## Étape 2.3 : Frontend
 
-Le client React charge la liste, envoie le DTO d'emprunt et déclenche le retour. Vite relaie `/api` vers le backend pendant le développement.
+L'interface est servie par Spring Boot sur `/`. Dans `static/js/equipment-api.js`, les données simulées sont remplacées par des appels `fetch` : chargement de la liste, envoi du DTO d'emprunt, retour. Un refus `400` ou `404` est affiché à l'utilisateur.
 
 ## Étape 2.4 : Vérification
 
-Tester les routes avec Swagger UI, puis lancer le client et vérifier les parcours de consultation, emprunt et retour.
+Tester les routes avec Swagger UI, puis ouvrir `http://localhost:8080` et vérifier les parcours de consultation, emprunt et retour, en français et en anglais.
 
 ## Récapitulatif
 

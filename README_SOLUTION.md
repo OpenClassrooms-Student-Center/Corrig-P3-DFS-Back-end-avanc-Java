@@ -1,6 +1,6 @@
 # EquipIT - Solution de référence
 
-Cette version implémente le fil rouge EquipIT avec un backend Java 25 / Spring Boot 4.0 et un client React / TypeScript.
+Cette version implémente le fil rouge EquipIT avec un backend Java 25 / Spring Boot 4.0 qui sert aussi l'interface web (Thymeleaf et JavaScript).
 
 ## Architecture
 
@@ -10,13 +10,14 @@ Cette version implémente le fil rouge EquipIT avec un backend Java 25 / Spring 
 - `equipment/EquipmentService.java` : règles d'emprunt et de retour.
 - `equipment/EquipmentController.java` : contrat REST.
 - `equipment/EquipmentExceptionHandler.java` : réponses d'erreur publiques.
-- `frontend/` : client React avec proxy Vite vers l'API.
+- `equipment/EquipmentPageController.java` : sert l'interface web sur `/`.
+- `src/main/resources/templates/index.html` et `src/main/resources/static/` : interface web, dont `js/equipment-api.js` appelle l'API.
 
 ## Vérification
 
 ```bash
 mvn test
-cd frontend && npm install && npm run build
+mvn spring-boot:run
 ```
 
-La validation doit être exécutée dans un environnement disposant du JDK 25, de Maven et de Node.js LTS.
+L'interface s'ouvre ensuite sur `http://localhost:8080`. La validation doit être exécutée dans un environnement disposant du JDK 25 et de Maven.
